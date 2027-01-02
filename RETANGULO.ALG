@@ -1,5 +1,15 @@
 Algoritmo "Retangulo"
 
+// Disciplina  :  [Algoritimos e Lógica de Programação]
+// Professor   : Nelio Alves
+
+// Descrição   : Fazer um programa para ler as medidas da base e altura de um retângulo. Em seguida, mostrar o valor
+//da área, perímetro e diagonal deste retângulo, com quatro casas decimais, conforme exemplos.
+
+
+// Autor(a)    : Lucas Francisco Duarte Cabral
+// Data atual  : 02/01/2027
+
 Var
 
    base, altura, perimetro, area, diagonal : real
